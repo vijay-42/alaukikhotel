@@ -1,0 +1,559 @@
+{
+  "alaukik-signage": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "ananta-gallery": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "aroma-buffet-2": {
+    "width": 2000,
+    "height": 1334,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "aroma-buffet-counter": {
+    "width": 1707,
+    "height": 2560,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1707
+    ]
+  },
+  "aroma-buffet": {
+    "width": 2000,
+    "height": 1334,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "aroma-dining": {
+    "width": 2000,
+    "height": 1334,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "aroma-entrance": {
+    "width": 2000,
+    "height": 1334,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "aroma-fruits": {
+    "width": 2000,
+    "height": 1334,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "aroma-spread": {
+    "width": 1707,
+    "height": 2560,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1707
+    ]
+  },
+  "aroma-table": {
+    "width": 2000,
+    "height": 1334,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "aroma-tea": {
+    "width": 2000,
+    "height": 1334,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "awards": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1536
+    ]
+  },
+  "check-in": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "corridor": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "double-1": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "double-2": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "double-3": {
+    "width": 1920,
+    "height": 2560,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "double-4": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "dwarkamai-chavadi": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "family-1": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "family-2": {
+    "width": 2000,
+    "height": 1334,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "godavari": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "google-rating": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "guests": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "hotel-exterior": {
+    "width": 2000,
+    "height": 1125,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "lendi-baug": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "lobby-lounge": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "lobby": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "manmad-hill": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "parking": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "prasadalaya": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "reception": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "sai-baba-murti": {
+    "width": 1080,
+    "height": 726,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "sai-baba-shrine": {
+    "width": 1006,
+    "height": 563,
+    "widths": [
+      384,
+      640,
+      960,
+      1006
+    ]
+  },
+  "sai-heritage-village": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "sai-portrait-lobby": {
+    "width": 1920,
+    "height": 2560,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "samadhi-mandir": {
+    "width": 1080,
+    "height": 683,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "shani-shingnapur": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "smoking-area": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "tea-tray": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "temple-day": {
+    "width": 810,
+    "height": 810,
+    "widths": [
+      384,
+      640,
+      810
+    ]
+  },
+  "temple-dusk": {
+    "width": 1600,
+    "height": 1066,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600
+    ]
+  },
+  "temple-shikhar-sky": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1080
+    ]
+  },
+  "temple-shikhar": {
+    "width": 991,
+    "height": 400,
+    "widths": [
+      384,
+      640,
+      960,
+      991
+    ]
+  },
+  "tripadvisor-rating": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "triple-1": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "triple-2": {
+    "width": 2000,
+    "height": 1500,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      2000
+    ]
+  },
+  "triple-3": {
+    "width": 1920,
+    "height": 2560,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  },
+  "wifi": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      384,
+      640,
+      960,
+      1280,
+      1600,
+      1920
+    ]
+  }
+}

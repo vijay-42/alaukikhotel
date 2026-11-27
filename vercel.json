@@ -1,0 +1,8 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/accomodation-1", "destination": "/rooms/", "permanent": true },
+    { "source": "/t-and-c", "destination": "/terms/", "permanent": true },
+    { "source": "/aroma-menu", "destination": "/dining/", "permanent": true }
+  ]
+}
