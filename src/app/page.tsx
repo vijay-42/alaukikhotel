@@ -331,6 +331,66 @@ export default function Home() {
         <GalleryStrip items={gallery} title={<h2 className="text-5xl sm:text-6xl">Inside <em>the hotel</em></h2>} />
       </section>
 
+      {/* ── Reel + Sai Shishir Tours ─────────────────────── */}
+      <section className="overflow-hidden bg-night py-24 text-paper lg:py-32">
+        <Container className="grid items-center gap-14 lg:grid-cols-12 lg:gap-12">
+          <Reveal className="order-2 lg:order-1 lg:col-span-5">
+            <div className="relative mx-auto w-[21rem] max-w-full">
+              <div aria-hidden className="absolute -inset-3 border border-brass-light/30" />
+              <div className="relative overflow-hidden bg-ink shadow-[0_40px_80px_-30px_rgba(0,0,0,0.7)]">
+                <iframe
+                  src="https://www.instagram.com/reel/DgNKD-9IfPv/embed/"
+                  title="Instagram reel from Alaukik Hotel Shirdi"
+                  loading="lazy"
+                  allow="autoplay; encrypted-media; picture-in-picture; clipboard-write"
+                  allowFullScreen
+                  className="block h-[38rem] w-full border-0 bg-paper"
+                />
+              </div>
+            </div>
+            <p className="mt-6 text-center text-sm text-paper/55">Jyotirlinga darshan: Trimbakeshwar, Grishneshwar and Bhimashankar</p>
+          </Reveal>
+
+          <div className="order-1 lg:order-2 lg:col-span-6 lg:col-start-7">
+            <Reveal>
+              <p className="label text-brass-light">On Instagram · Sai Shishir Tours</p>
+              <h2 className="mt-6 text-5xl leading-[1.05] sm:text-6xl">
+                Travel with safety, <em className="text-brass-light">travel with comfort</em>, travel the way you want.
+              </h2>
+              <p className="mt-7 max-w-xl text-lg leading-relaxed text-paper/70">
+                Sai Shishir Tours began in 2013 with a single Shirdi package and a 9-seater tempo. Today they plan pilgrimage,
+                domestic and international trips from Bangalore, with priority darshan arrangements at Shirdi.
+              </p>
+            </Reveal>
+            <Reveal as="ul" delay={100} className="mt-10 grid grid-cols-3 border-y border-paper/15">
+              {(
+                [
+                  ["2013", "Trusted since"],
+                  ["1 Lakh+", "Travellers"],
+                  ["Darshan", "Priority at Shirdi"],
+                ] as const
+              ).map(([v, l], i) => (
+                <li key={l} className={`py-6 ${i ? "border-l border-paper/15 pl-5 sm:pl-7" : "pr-4"}`}>
+                  <p className="font-display text-2xl text-paper sm:text-3xl">{v}</p>
+                  <p className="label mt-2 text-[0.58rem] text-paper/50">{l}</p>
+                </li>
+              ))}
+            </Reveal>
+            <Reveal delay={200} className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
+              <Button href="https://saishishirtours.in" variant="brass">Plan a Shirdi tour</Button>
+              <a href="https://wa.me/918951062993" className="link text-paper" target="_blank" rel="noopener">
+                WhatsApp +91 89510 62993 <span className="arrow" aria-hidden>→</span>
+              </a>
+            </Reveal>
+            <Reveal delay={250}>
+              <a href="https://www.instagram.com/reel/DgNKD-9IfPv/" target="_blank" rel="noopener" className="mt-8 inline-block text-sm text-paper/50 underline-offset-4 hover:text-paper hover:underline">
+                Watch on Instagram
+              </a>
+            </Reveal>
+          </div>
+        </Container>
+      </section>
+
       {/* ── Guests ───────────────────────────────────────── */}
       <section className="py-24 lg:py-36">
         <Container className="grid gap-12 lg:grid-cols-12">
