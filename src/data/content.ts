@@ -34,7 +34,7 @@ export const hotelFaqs: Faq[] = [
   },
   {
     q: "How can I book a room at Alaukik Hotel?",
-    a: `Book directly on this website for the best rate, call +91 98684 44444, or message us on WhatsApp at +91 98090 90994. Group, tour and corporate bookings get special arrangements.`,
+    a: `Book directly on this website for the best rate, call or WhatsApp us on +91 98090 90994. Group, tour and corporate bookings get special arrangements.`,
   },
   {
     q: "What is the child and extra bed policy?",

@@ -42,7 +42,7 @@ export function Footer() {
             <address className="mt-10 space-y-2 not-italic">
               <a href={site.mapsUrl} target="_blank" rel="noopener" className="block max-w-xs hover:text-paper">{fullAddress}</a>
               <a href={`tel:${site.phone.tel}`} className="block hover:text-paper">{site.phone.display}</a>
-              <a href={whatsappLink()} target="_blank" rel="noopener" className="block hover:text-paper">WhatsApp {site.phoneAlt.display}</a>
+              <a href={whatsappLink()} target="_blank" rel="noopener" className="block hover:text-paper">WhatsApp us</a>
               <a href={`mailto:${site.email}`} className="block hover:text-paper">{site.email}</a>
             </address>
           </div>

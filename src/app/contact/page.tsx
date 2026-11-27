@@ -6,14 +6,14 @@ import { site, fullAddress, whatsappLink } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Contact & Directions | Alaukik Hotel Shirdi",
-  description: `Contact Alaukik Hotel Shirdi: call ${site.phone.display}, WhatsApp ${site.phoneAlt.display} or email ${site.email}. ${fullAddress}. Open 24 hours.`,
+  description: `Contact Alaukik Hotel Shirdi: call or WhatsApp ${site.phone.display} or email ${site.email}. ${fullAddress}. Open 24 hours.`,
   path: "/contact/",
 });
 
 export default function ContactPage() {
   const rows = [
     { label: "Reservations", value: site.phone.display, href: `tel:${site.phone.tel}` },
-    { label: "WhatsApp", value: site.phoneAlt.display, href: whatsappLink() },
+    { label: "WhatsApp", value: "Chat with us", href: whatsappLink() },
     { label: "Email", value: site.email, href: `mailto:${site.email}` },
     { label: "Address", value: fullAddress, href: site.mapsUrl },
     { label: "Front desk", value: "Open 24 hours, 365 days", href: undefined },

@@ -61,7 +61,7 @@ export default function Home() {
               </p>
             </div>
             <MaskedLines
-              className="mt-5 text-[2.5rem] leading-[1.02] sm:mt-6 sm:text-6xl lg:text-[5.4rem]"
+              className="mt-5 text-[2.5rem] leading-[1.02] max-[359px]:text-[2.05rem] [@media(max-height:680px)]:mt-3 sm:mt-6 sm:text-6xl lg:text-[5.4rem]"
               lines={[
                 "Two hundred metres",
                 <>from <em className="text-brass-light">Shri Sai Baba</em></>,
@@ -71,7 +71,7 @@ export default function Home() {
             <p className="fade-in mt-6 hidden max-w-xl text-base leading-relaxed text-paper/80 sm:block sm:text-lg" style={d("0.5s")}>
               A calm, pure-vegetarian hotel for Sai devotees. Walk to Kakad Aarti before dawn, then come back to a quiet room.
             </p>
-            <div className="fade-in mt-8 flex gap-3 sm:mt-9" style={d("0.65s")}>
+            <div className="fade-in mt-8 flex gap-3 [@media(max-height:680px)]:mt-6 sm:mt-9" style={d("0.65s")}>
               <Button href="#booking" variant="brass" className="flex-1 px-4 sm:flex-none sm:px-7">Check availability</Button>
               <Button href="/rooms/" variant="light" className="flex-1 px-4 sm:flex-none sm:px-7">View rooms</Button>
             </div>
@@ -96,7 +96,7 @@ export default function Home() {
               <dd className="mt-1.5 text-sm leading-snug"><NextAarti /></dd>
             </div>
           </dl>
-          <NextAarti className="fade-in mt-10 border-t border-paper/20 pt-5 text-sm text-paper/75 lg:hidden" />
+          <NextAarti className="fade-in mt-10 [@media(max-height:680px)]:mt-6 border-t border-paper/20 pt-5 text-sm text-paper/75 lg:hidden" />
         </Container>
       </ScrollHero>
 
@@ -378,8 +378,8 @@ export default function Home() {
             </Reveal>
             <Reveal delay={200} className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
               <Button href="https://saishishirtours.in" variant="brass">Plan a Shirdi tour</Button>
-              <a href="https://wa.me/918951062993" className="link text-paper" target="_blank" rel="noopener">
-                WhatsApp +91 89510 62993 <span className="arrow" aria-hidden>→</span>
+              <a href="https://wa.me/919809090994" className="link text-paper" target="_blank" rel="noopener">
+                WhatsApp +91 98090 90994 <span className="arrow" aria-hidden>→</span>
               </a>
             </Reveal>
             <Reveal delay={250}>

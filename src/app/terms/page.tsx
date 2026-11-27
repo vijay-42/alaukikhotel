@@ -80,7 +80,7 @@ export default function TermsPage() {
           <h2>Contact</h2>
           <p>
             Questions about a booking or these policies? Email <a href={`mailto:${site.email}`}>{site.email}</a> or call{" "}
-            <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a> / <a href={`tel:${site.phoneAlt.tel}`}>{site.phoneAlt.display}</a>.
+            <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a>.
           </p>
         </Container>
       </section>

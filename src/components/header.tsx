@@ -253,7 +253,7 @@ export function Header() {
               </div>
               <div>
                 <p className="label text-[0.64rem] text-brass-light">WhatsApp</p>
-                <a href={whatsappLink()} target="_blank" rel="noopener" className="mt-2 block font-display text-xl text-paper hover:text-brass-light">{site.phoneAlt.display}</a>
+                <a href={whatsappLink()} target="_blank" rel="noopener" className="mt-2 block font-display text-xl text-paper hover:text-brass-light">Chat with us</a>
               </div>
               <div>
                 <p className="label text-[0.64rem] text-brass-light">Email</p>

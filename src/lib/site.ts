@@ -22,8 +22,7 @@ export const site = {
   mapsUrl: "https://share.google/LUEYxbNrXgWpWqLES",
   mapsEmbedQuery: "Alaukik Hotel, New Pimpalwadi Road, Shirdi 423109",
 
-  phone: { display: "+91 98684 44444", tel: "+919868444444" },
-  phoneAlt: { display: "+91 98090 90994", tel: "+919809090994" },
+  phone: { display: "+91 98090 90994", tel: "+919809090994" },
   whatsapp: "919809090994",
   email: "info@alaukikhotel.com",
   emailReservations: "reservation@alaukikhotel.com",
